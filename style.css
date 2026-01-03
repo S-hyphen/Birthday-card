@@ -1,0 +1,85 @@
+/* Page container */
+
+html, body {
+    margin: 0;
+    padding: 0;
+    background-color: #3c022a;
+}
+
+.container {
+    min-height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+   
+}
+
+
+/* Main card */
+.card-content {
+    margin: 20px;
+    padding: 25px;
+    background-color: #FADADD;
+    border-radius: 12px;
+    box-shadow: 3px 8px 20px  #FADADD;
+    width: 60%;
+}
+
+/* Main title */
+.main-title {
+    font-family: 'Pacifico', cursive;
+    color: #b13e64;
+    font-size: 2.6em;
+    text-align: center;
+    margin: 20px 0;
+    
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-shadow: 3px 3px 6px #7d364e;
+}
+
+/* Section heading */
+h1 {
+    font-family: 'Pacifico', cursive;
+    color: #6A1B9A;
+    font-size: 2em;
+    margin: 10px 0;
+    letter-spacing: 1px;
+    text-shadow:2px 2px 4px #6A1B9A;
+
+}
+
+/* Paragraph text */
+p {
+    font-family: 'Pacifico', cursive;
+    color: #2E2E2E;
+    font-size: 1.2em;
+    margin: 10px 0;
+    line-height: 1.6;
+    text-shadow: 1px 2px 2px #2E2E2E;
+}
+
+/* List items */
+li {
+    font-family: 'Pacifico', cursive;
+    color: #2E2E2E;
+    font-size: 1.15em;
+    margin: 8px 0;
+    line-height: 1.5;
+    text-shadow: 1px 1px 2px #2E2E2E;
+}
+
+/* Card frame (soft contrast, not harsh) */
+.cardframe {
+    background-color: #F3C6D3;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+/* Image section */
+.image-section {
+    text-align: center;
+    width: 50%;
+    margin: auto;
+}
